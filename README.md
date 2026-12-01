@@ -79,6 +79,8 @@ A table of things ...
 
 ### Articles I've added to my [Link Ace](https://links.pgmac.net.au/) list
 
+* [Saturday Morning Breakfast Cereal - Nose Elf](https://www.smbc-comics.com/comic/nose-elf)
+* [www.theguardian.com](https://www.theguardian.com/technology/2026/nov/30/anthropic-to-announce-it-has-cracked-encryption-designed-to-protect-against-quantum-computers)
 * [Saturday Morning Breakfast Cereal - Pray](https://www.smbc-comics.com/comic/pray-3)
 * [Saturday Morning Breakfast Cereal - Mustache](https://www.smbc-comics.com/comic/mustache)
 * [Saturday Morning Breakfast Cereal - Breed](https://www.smbc-comics.com/comic/breed)
@@ -87,8 +89,6 @@ A table of things ...
 * [Jev is probably Qwen3.5-35B-A3B](https://modaic.dev/blog/latency-doesnt-lie)
 * [Saturday Morning Breakfast Cereal - Wowww](https://www.smbc-comics.com/comic/wowww)
 * [Saturday Morning Breakfast Cereal - Vintage](https://www.smbc-comics.com/comic/vintage-2)
-* [Active intrusion campaign against Check Point security management servers](https://www.greynoise.io/blog/check-point-security-management-servers-intrusion-campaign)
-* [GL.iNet Security Notice 2026-11-20](https://www.gl-inet.com/en-us/blogs/blog/glinet-security-notice-2026-11-20)
 
 ### Things I'm star-ing
 
