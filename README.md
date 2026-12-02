@@ -79,6 +79,7 @@ A table of things ...
 
 ### Articles I've added to my [Link Ace](https://links.pgmac.net.au/) list
 
+* [Saturday Morning Breakfast Cereal - Kill](https://www.smbc-comics.com/comic/kill-2)
 * [Saturday Morning Breakfast Cereal - Nose Elf](https://www.smbc-comics.com/comic/nose-elf)
 * [www.theguardian.com](https://www.theguardian.com/technology/2026/nov/30/anthropic-to-announce-it-has-cracked-encryption-designed-to-protect-against-quantum-computers)
 * [Saturday Morning Breakfast Cereal - Pray](https://www.smbc-comics.com/comic/pray-3)
@@ -88,7 +89,6 @@ A table of things ...
 * [Saturday Morning Breakfast Cereal - Staring](https://www.smbc-comics.com/comic/staring)
 * [Jev is probably Qwen3.5-35B-A3B](https://modaic.dev/blog/latency-doesnt-lie)
 * [Saturday Morning Breakfast Cereal - Wowww](https://www.smbc-comics.com/comic/wowww)
-* [Saturday Morning Breakfast Cereal - Vintage](https://www.smbc-comics.com/comic/vintage-2)
 
 ### Things I'm star-ing
 
