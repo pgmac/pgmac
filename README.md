@@ -79,16 +79,16 @@ A table of things ...
 
 ### Articles I've added to my [Link Ace](https://links.pgmac.net.au/) list
 
-* [Saturday Morning Breakfast Cereal - Kill](https://www.smbc-comics.com/comic/kill-2)
-* [Saturday Morning Breakfast Cereal - Nose Elf](https://www.smbc-comics.com/comic/nose-elf)
-* [www.theguardian.com](https://www.theguardian.com/technology/2026/nov/30/anthropic-to-announce-it-has-cracked-encryption-designed-to-protect-against-quantum-computers)
-* [Saturday Morning Breakfast Cereal - Pray](https://www.smbc-comics.com/comic/pray-3)
-* [Saturday Morning Breakfast Cereal - Mustache](https://www.smbc-comics.com/comic/mustache)
-* [Saturday Morning Breakfast Cereal - Breed](https://www.smbc-comics.com/comic/breed)
-* [Company Culture = Slack Emoji ÷ √Headcount](https://lia.mg/posts/measuring-company-culture-with-slack-emoji/)
-* [Saturday Morning Breakfast Cereal - Staring](https://www.smbc-comics.com/comic/staring)
-* [Jev is probably Qwen3.5-35B-A3B](https://modaic.dev/blog/latency-doesnt-lie)
-* [Saturday Morning Breakfast Cereal - Wowww](https://www.smbc-comics.com/comic/wowww)
+* [Saturday Morning Breakfast Cereal - Hem](https://www.smbc-comics.com/comic/hem)
+* [Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs](https://github.com/QuixiAI/nvdriver)
+* [Usb2shell: Root on Linux from a USB Plug-In](https://usb2shell.com/)
+* [Advent of Puzzles – An advent calendar with 25 logic puzzles](https://adventofpuzzles.io/)
+* [Repository Is Maintained by the New Official Heretic Community](https://github.com/Vinay-Umrethe/heretic)
+* [OpenMono: The open-source mono font](https://openmono.com/)
+* [NSA advises immediate transition to post-quantum cryptography](https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/)
+* [What to Make of the NSA Advisory](https://words.filippo.io/nsa-advisory/)
+* [OpenSSH Post-Quantum Cryptography](https://www.openssh.org/pq.html)
+* [Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth](https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html)
 
 ### Things I'm star-ing
 
