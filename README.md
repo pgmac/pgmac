@@ -79,6 +79,7 @@ A table of things ...
 
 ### Articles I've added to my [Link Ace](https://links.pgmac.net.au/) list
 
+* [Saturday Morning Breakfast Cereal - Mona](https://www.smbc-comics.com/comic/mona)
 * [Saturday Morning Breakfast Cereal - Clip](https://www.smbc-comics.com/comic/clip)
 * [Rex is now available to everyone](https://www.superlogical.com/updates/rex-available-to-everyone)
 * [Critical 21-year-old Linux flaw lets hackers bypass firewall rules](https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules/)
@@ -88,7 +89,6 @@ A table of things ...
 * [Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs](https://github.com/QuixiAI/nvdriver)
 * [Usb2shell: Root on Linux from a USB Plug-In](https://usb2shell.com/)
 * [Advent of Puzzles – An advent calendar with 25 logic puzzles](https://adventofpuzzles.io/)
-* [Repository Is Maintained by the New Official Heretic Community](https://github.com/Vinay-Umrethe/heretic)
 
 ### Things I'm star-ing
 
