@@ -79,16 +79,16 @@ A table of things ...
 
 ### Articles I've added to my [Link Ace](https://links.pgmac.net.au/) list
 
+* [Saturday Morning Breakfast Cereal - Clip](https://www.smbc-comics.com/comic/clip)
+* [Rex is now available to everyone](https://www.superlogical.com/updates/rex-available-to-everyone)
+* [Critical 21-year-old Linux flaw lets hackers bypass firewall rules](https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules/)
+* [Entropy | King Gizzard & The Lizard Wizard](https://kinggizzard.bandcamp.com/album/entropy)
+* [iroh, the NSA and PQC — iroh](https://www.iroh.computer/blog/iroh-the-nsa-and-pqc)
 * [Saturday Morning Breakfast Cereal - Hem](https://www.smbc-comics.com/comic/hem)
 * [Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs](https://github.com/QuixiAI/nvdriver)
 * [Usb2shell: Root on Linux from a USB Plug-In](https://usb2shell.com/)
 * [Advent of Puzzles – An advent calendar with 25 logic puzzles](https://adventofpuzzles.io/)
 * [Repository Is Maintained by the New Official Heretic Community](https://github.com/Vinay-Umrethe/heretic)
-* [OpenMono: The open-source mono font](https://openmono.com/)
-* [NSA advises immediate transition to post-quantum cryptography](https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/)
-* [What to Make of the NSA Advisory](https://words.filippo.io/nsa-advisory/)
-* [OpenSSH Post-Quantum Cryptography](https://www.openssh.org/pq.html)
-* [Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth](https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html)
 
 ### Things I'm star-ing
 
