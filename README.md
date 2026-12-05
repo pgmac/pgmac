@@ -79,6 +79,7 @@ A table of things ...
 
 ### Articles I've added to my [Link Ace](https://links.pgmac.net.au/) list
 
+* [How to find and upgrade SSH and PGP keys using P‑256, ED25519, and Curve25519](https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys)
 * [Saturday Morning Breakfast Cereal - Mona](https://www.smbc-comics.com/comic/mona)
 * [Saturday Morning Breakfast Cereal - Clip](https://www.smbc-comics.com/comic/clip)
 * [Rex is now available to everyone](https://www.superlogical.com/updates/rex-available-to-everyone)
@@ -88,7 +89,6 @@ A table of things ...
 * [Saturday Morning Breakfast Cereal - Hem](https://www.smbc-comics.com/comic/hem)
 * [Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs](https://github.com/QuixiAI/nvdriver)
 * [Usb2shell: Root on Linux from a USB Plug-In](https://usb2shell.com/)
-* [Advent of Puzzles – An advent calendar with 25 logic puzzles](https://adventofpuzzles.io/)
 
 ### Things I'm star-ing
 
