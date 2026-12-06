@@ -79,16 +79,16 @@ A table of things ...
 
 ### Articles I've added to my [Link Ace](https://links.pgmac.net.au/) list
 
+* [OpenSSH: "switch default key type generated to ECDSA NISTP384"](https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8)
+* [Joint statement from Anthropic and OpenAI on recent advances in cryptography](https://www.anthropic.com/news/joint-statement-cryptography)
+* [Yes, P-256 is probably cooked](https://www.int08h.com/post/how-cooked-are-your-keys/)
+* [DKIM was introduced at a unlucky time; or, happy 20 years of CVE-2008-0166](https://dreamstation.systems/personal/dkimdebian.html)
+* [FreeHand](https://microsoft.github.io/FreeHand/)
+* [RSS Still Works](https://toolbox.rss.here.now/)
 * [Saturday Morning Breakfast Cereal - Fate](https://www.smbc-comics.com/comic/fate)
 * [How to find and upgrade SSH and PGP keys using P‑256, ED25519, and Curve25519](https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys)
 * [Saturday Morning Breakfast Cereal - Mona](https://www.smbc-comics.com/comic/mona)
 * [Saturday Morning Breakfast Cereal - Clip](https://www.smbc-comics.com/comic/clip)
-* [Rex is now available to everyone](https://www.superlogical.com/updates/rex-available-to-everyone)
-* [Critical 21-year-old Linux flaw lets hackers bypass firewall rules](https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules/)
-* [Entropy | King Gizzard & The Lizard Wizard](https://kinggizzard.bandcamp.com/album/entropy)
-* [iroh, the NSA and PQC — iroh](https://www.iroh.computer/blog/iroh-the-nsa-and-pqc)
-* [Saturday Morning Breakfast Cereal - Hem](https://www.smbc-comics.com/comic/hem)
-* [Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs](https://github.com/QuixiAI/nvdriver)
 
 ### Things I'm star-ing
 
