@@ -79,6 +79,7 @@ A table of things ...
 
 ### Articles I've added to my [Link Ace](https://links.pgmac.net.au/) list
 
+* [Saturday Morning Breakfast Cereal - Ego](https://www.smbc-comics.com/comic/ego)
 * [OpenSSH: "switch default key type generated to ECDSA NISTP384"](https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8)
 * [Joint statement from Anthropic and OpenAI on recent advances in cryptography](https://www.anthropic.com/news/joint-statement-cryptography)
 * [Yes, P-256 is probably cooked](https://www.int08h.com/post/how-cooked-are-your-keys/)
@@ -88,7 +89,6 @@ A table of things ...
 * [Saturday Morning Breakfast Cereal - Fate](https://www.smbc-comics.com/comic/fate)
 * [How to find and upgrade SSH and PGP keys using P‑256, ED25519, and Curve25519](https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys)
 * [Saturday Morning Breakfast Cereal - Mona](https://www.smbc-comics.com/comic/mona)
-* [Saturday Morning Breakfast Cereal - Clip](https://www.smbc-comics.com/comic/clip)
 
 ### Things I'm star-ing
 
