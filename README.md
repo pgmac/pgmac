@@ -79,16 +79,16 @@ A table of things ...
 
 ### Articles I've added to my [Link Ace](https://links.pgmac.net.au/) list
 
+* [Saturday Morning Breakfast Cereal - Shared](https://www.smbc-comics.com/comic/shared)
+* [Critical Vulnerability Chain in TeamViewer Clients](https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/)
+* [Unprivileged users can hijack TCP ports on Linux kernels since 4.11](https://www.openwall.com/lists/oss-security/2026/12/07/3)
+* [Roman's First Images - NASA Science](https://science.nasa.gov/mission/roman-space-telescope/first-images/)
+* [www.abc.net.au](https://www.abc.net.au/news/2026-12-08/nancy-grace-roman-telescope-first-images-released-live-blog/107472100)
 * [Saturday Morning Breakfast Cereal - Ego](https://www.smbc-comics.com/comic/ego)
 * [OpenSSH: "switch default key type generated to ECDSA NISTP384"](https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8)
 * [Joint statement from Anthropic and OpenAI on recent advances in cryptography](https://www.anthropic.com/news/joint-statement-cryptography)
 * [Yes, P-256 is probably cooked](https://www.int08h.com/post/how-cooked-are-your-keys/)
 * [DKIM was introduced at a unlucky time; or, happy 20 years of CVE-2008-0166](https://dreamstation.systems/personal/dkimdebian.html)
-* [FreeHand](https://microsoft.github.io/FreeHand/)
-* [RSS Still Works](https://toolbox.rss.here.now/)
-* [Saturday Morning Breakfast Cereal - Fate](https://www.smbc-comics.com/comic/fate)
-* [How to find and upgrade SSH and PGP keys using P‑256, ED25519, and Curve25519](https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys)
-* [Saturday Morning Breakfast Cereal - Mona](https://www.smbc-comics.com/comic/mona)
 
 ### Things I'm star-ing
 
