@@ -79,6 +79,8 @@ A table of things ...
 
 ### Articles I've added to my [Link Ace](https://links.pgmac.net.au/) list
 
+* [Saturday Morning Breakfast Cereal - Ray](https://www.smbc-comics.com/comic/ray)
+* [HashiCorp has identified unauthorized access to HCP Terraform](https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-9-2026/78844)
 * [Saturday Morning Breakfast Cereal - Mantis](https://www.smbc-comics.com/comic/mantis)
 * [Saturday Morning Breakfast Cereal - Shared](https://www.smbc-comics.com/comic/shared)
 * [Critical Vulnerability Chain in TeamViewer Clients](https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/)
@@ -87,8 +89,6 @@ A table of things ...
 * [www.abc.net.au](https://www.abc.net.au/news/2026-12-08/nancy-grace-roman-telescope-first-images-released-live-blog/107472100)
 * [Saturday Morning Breakfast Cereal - Ego](https://www.smbc-comics.com/comic/ego)
 * [OpenSSH: "switch default key type generated to ECDSA NISTP384"](https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8)
-* [Joint statement from Anthropic and OpenAI on recent advances in cryptography](https://www.anthropic.com/news/joint-statement-cryptography)
-* [Yes, P-256 is probably cooked](https://www.int08h.com/post/how-cooked-are-your-keys/)
 
 ### Things I'm star-ing
 
