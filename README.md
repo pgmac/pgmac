@@ -79,6 +79,7 @@ A table of things ...
 
 ### Articles I've added to my [Link Ace](https://links.pgmac.net.au/) list
 
+* [Saturday Morning Breakfast Cereal - Cleo](https://www.smbc-comics.com/comic/cleo)
 * [Saturday Morning Breakfast Cereal - Ray](https://www.smbc-comics.com/comic/ray)
 * [HashiCorp has identified unauthorized access to HCP Terraform](https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-9-2026/78844)
 * [Saturday Morning Breakfast Cereal - Mantis](https://www.smbc-comics.com/comic/mantis)
@@ -88,10 +89,11 @@ A table of things ...
 * [Roman's First Images - NASA Science](https://science.nasa.gov/mission/roman-space-telescope/first-images/)
 * [www.abc.net.au](https://www.abc.net.au/news/2026-12-08/nancy-grace-roman-telescope-first-images-released-live-blog/107472100)
 * [Saturday Morning Breakfast Cereal - Ego](https://www.smbc-comics.com/comic/ego)
-* [OpenSSH: "switch default key type generated to ECDSA NISTP384"](https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8)
 
 ### Things I'm star-ing
 
+* [ARTEX](https://github.com/BaaRai/ARTEX)
+  ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.
 * [PcapAnalyzer](https://github.com/sebaandrada-cell/PcapAnalyzer)
   Free, self-hosted pcap analyzer with 27 problem detectors and AI investigation
 * [OpenSLO](https://github.com/OpenSLO/OpenSLO)
@@ -110,8 +112,6 @@ A table of things ...
   Agent tooling for generative LEGO models building, built with Astra and Opus 5.5, powered by Jev
 * [ax](https://github.com/google/ax)
   Agent Executor (AX) is Google's open agentic orchestration runtime
-* [skills](https://github.com/typesafe-ai/skills)
-  Agent skills for building with TypeSafe's System One API
 
 ### My Blog Posts
 
