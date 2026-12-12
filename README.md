@@ -79,16 +79,16 @@ A table of things ...
 
 ### Articles I've added to my [Link Ace](https://links.pgmac.net.au/) list
 
+* [Saturday Morning Breakfast Cereal - Yay](https://www.smbc-comics.com/comic/yay)
+* [GitLab pushes a prompt injection to every instance](https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/)
+* [Grafana introduces open-weight models for Observability](https://grafana.com/press/2026/12/10/grafana-labs-introduces-specialized-open-weight-and-decision-models/)
+* [Artex: AI autonomous penetration testing system](https://github.com/BaaRai/ARTEX)
+* [Evangelion UI](https://www.ff.bio/ui/evangelion)
+* [OpenFace – A permanent archive for open-source AI models](https://openface.co/)
+* [cryptography-letter.ai](https://cryptography-letter.ai/)
 * [Saturday Morning Breakfast Cereal - Cleo](https://www.smbc-comics.com/comic/cleo)
 * [Saturday Morning Breakfast Cereal - Ray](https://www.smbc-comics.com/comic/ray)
 * [HashiCorp has identified unauthorized access to HCP Terraform](https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-9-2026/78844)
-* [Saturday Morning Breakfast Cereal - Mantis](https://www.smbc-comics.com/comic/mantis)
-* [Saturday Morning Breakfast Cereal - Shared](https://www.smbc-comics.com/comic/shared)
-* [Critical Vulnerability Chain in TeamViewer Clients](https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/)
-* [Unprivileged users can hijack TCP ports on Linux kernels since 4.11](https://www.openwall.com/lists/oss-security/2026/12/07/3)
-* [Roman's First Images - NASA Science](https://science.nasa.gov/mission/roman-space-telescope/first-images/)
-* [www.abc.net.au](https://www.abc.net.au/news/2026-12-08/nancy-grace-roman-telescope-first-images-released-live-blog/107472100)
-* [Saturday Morning Breakfast Cereal - Ego](https://www.smbc-comics.com/comic/ego)
 
 ### Things I'm star-ing
 
