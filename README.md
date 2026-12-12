@@ -79,6 +79,7 @@ A table of things ...
 
 ### Articles I've added to my [Link Ace](https://links.pgmac.net.au/) list
 
+* [Saturday Morning Breakfast Cereal - Language](https://www.smbc-comics.com/comic/language-7)
 * [Saturday Morning Breakfast Cereal - Yay](https://www.smbc-comics.com/comic/yay)
 * [GitLab pushes a prompt injection to every instance](https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/)
 * [Grafana introduces open-weight models for Observability](https://grafana.com/press/2026/12/10/grafana-labs-introduces-specialized-open-weight-and-decision-models/)
@@ -88,10 +89,11 @@ A table of things ...
 * [cryptography-letter.ai](https://cryptography-letter.ai/)
 * [Saturday Morning Breakfast Cereal - Cleo](https://www.smbc-comics.com/comic/cleo)
 * [Saturday Morning Breakfast Cereal - Ray](https://www.smbc-comics.com/comic/ray)
-* [HashiCorp has identified unauthorized access to HCP Terraform](https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-9-2026/78844)
 
 ### Things I'm star-ing
 
+* [TableTop-Beamer](https://github.com/McFredward/TableTop-Beamer)
+  Atmospheric projection mapping for tabletop board games.
 * [ARTEX](https://github.com/BaaRai/ARTEX)
   ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.
 * [PcapAnalyzer](https://github.com/sebaandrada-cell/PcapAnalyzer)
@@ -110,8 +112,6 @@ A table of things ...
   Photo-based reconstruction of classic Commodore 64 keycap lettering, with desktop fonts, webfont, editable outlines, and a specimen.
 * [ldraw-nova](https://github.com/anteloc/ldraw-nova)
   Agent tooling for generative LEGO models building, built with Astra and Opus 5.5, powered by Jev
-* [ax](https://github.com/google/ax)
-  Agent Executor (AX) is Google's open agentic orchestration runtime
 
 ### My Blog Posts
 
