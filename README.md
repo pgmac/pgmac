@@ -79,6 +79,7 @@ A table of things ...
 
 ### Articles I've added to my [Link Ace](https://links.pgmac.net.au/) list
 
+* [TableTop-Beamer: Atmospheric projection mapping for tabletop board games](https://github.com/McFredward/TableTop-Beamer)
 * [Saturday Morning Breakfast Cereal - Language](https://www.smbc-comics.com/comic/language-7)
 * [Saturday Morning Breakfast Cereal - Yay](https://www.smbc-comics.com/comic/yay)
 * [GitLab pushes a prompt injection to every instance](https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/)
@@ -88,10 +89,11 @@ A table of things ...
 * [OpenFace – A permanent archive for open-source AI models](https://openface.co/)
 * [cryptography-letter.ai](https://cryptography-letter.ai/)
 * [Saturday Morning Breakfast Cereal - Cleo](https://www.smbc-comics.com/comic/cleo)
-* [Saturday Morning Breakfast Cereal - Ray](https://www.smbc-comics.com/comic/ray)
 
 ### Things I'm star-ing
 
+* [whichllm](https://github.com/Andyyyy64/whichllm)
+  Find the local LLM that actually runs and performs best on your hardware. Ranked by real, recency-aware benchmarks, not parameter count. One command, run it instantly.
 * [TableTop-Beamer](https://github.com/McFredward/TableTop-Beamer)
   Atmospheric projection mapping for tabletop board games.
 * [ARTEX](https://github.com/BaaRai/ARTEX)
@@ -110,8 +112,6 @@ A table of things ...
   Your personal AI agent in your own Cloudflare account. Chat, memory, tasks, notes and scheduled reminders, deployed with one command: npx create-talorys@latest. Free-tier friendly, single-user, no telemetry.
 * [c64-keyboard-font](https://github.com/szabadkai/c64-keyboard-font)
   Photo-based reconstruction of classic Commodore 64 keycap lettering, with desktop fonts, webfont, editable outlines, and a specimen.
-* [ldraw-nova](https://github.com/anteloc/ldraw-nova)
-  Agent tooling for generative LEGO models building, built with Astra and Opus 5.5, powered by Jev
 
 ### My Blog Posts
 
