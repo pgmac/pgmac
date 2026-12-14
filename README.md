@@ -79,6 +79,7 @@ A table of things ...
 
 ### Articles I've added to my [Link Ace](https://links.pgmac.net.au/) list
 
+* [Saturday Morning Breakfast Cereal - Clearing](https://www.smbc-comics.com/comic/clearing)
 * [TableTop-Beamer: Atmospheric projection mapping for tabletop board games](https://github.com/McFredward/TableTop-Beamer)
 * [Saturday Morning Breakfast Cereal - Language](https://www.smbc-comics.com/comic/language-7)
 * [Saturday Morning Breakfast Cereal - Yay](https://www.smbc-comics.com/comic/yay)
@@ -88,7 +89,6 @@ A table of things ...
 * [Evangelion UI](https://www.ff.bio/ui/evangelion)
 * [OpenFace – A permanent archive for open-source AI models](https://openface.co/)
 * [cryptography-letter.ai](https://cryptography-letter.ai/)
-* [Saturday Morning Breakfast Cereal - Cleo](https://www.smbc-comics.com/comic/cleo)
 
 ### Things I'm star-ing
 
