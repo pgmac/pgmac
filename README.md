@@ -79,6 +79,9 @@ A table of things ...
 
 ### Articles I've added to my [Link Ace](https://links.pgmac.net.au/) list
 
+* [Saturday Morning Breakfast Cereal - Solved](https://www.smbc-comics.com/comic/solved-2)
+* [TortillaGit: TortoiseGit for Everyone!](https://tortillagit.org)
+* [Technical Review at Oxide](https://rfd.shared.oxide.computer/rfd/0801)
 * [Saturday Morning Breakfast Cereal - Clearing](https://www.smbc-comics.com/comic/clearing)
 * [TableTop-Beamer: Atmospheric projection mapping for tabletop board games](https://github.com/McFredward/TableTop-Beamer)
 * [Saturday Morning Breakfast Cereal - Language](https://www.smbc-comics.com/comic/language-7)
@@ -86,9 +89,6 @@ A table of things ...
 * [GitLab pushes a prompt injection to every instance](https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/)
 * [Grafana introduces open-weight models for Observability](https://grafana.com/press/2026/12/10/grafana-labs-introduces-specialized-open-weight-and-decision-models/)
 * [Artex: AI autonomous penetration testing system](https://github.com/BaaRai/ARTEX)
-* [Evangelion UI](https://www.ff.bio/ui/evangelion)
-* [OpenFace – A permanent archive for open-source AI models](https://openface.co/)
-* [cryptography-letter.ai](https://cryptography-letter.ai/)
 
 ### Things I'm star-ing
 
