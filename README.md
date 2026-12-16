@@ -79,6 +79,7 @@ A table of things ...
 
 ### Articles I've added to my [Link Ace](https://links.pgmac.net.au/) list
 
+* [Saturday Morning Breakfast Cereal - AAA](https://www.smbc-comics.com/comic/aaa-2)
 * [Saturday Morning Breakfast Cereal - Solved](https://www.smbc-comics.com/comic/solved-2)
 * [TortillaGit: TortoiseGit for Everyone!](https://tortillagit.org)
 * [Technical Review at Oxide](https://rfd.shared.oxide.computer/rfd/0801)
@@ -88,7 +89,6 @@ A table of things ...
 * [Saturday Morning Breakfast Cereal - Yay](https://www.smbc-comics.com/comic/yay)
 * [GitLab pushes a prompt injection to every instance](https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/)
 * [Grafana introduces open-weight models for Observability](https://grafana.com/press/2026/12/10/grafana-labs-introduces-specialized-open-weight-and-decision-models/)
-* [Artex: AI autonomous penetration testing system](https://github.com/BaaRai/ARTEX)
 
 ### Things I'm star-ing
 
