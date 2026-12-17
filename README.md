@@ -79,20 +79,39 @@ A table of things ...
 
 ### Articles I've added to my [Link Ace](https://links.pgmac.net.au/) list
 
+* [Saturday Morning Breakfast Cereal - Blush](https://www.smbc-comics.com/comic/blush)
+* [Internet Friends](https://xkcd.com/3338/)
+* [CVE-2026-128988: PHP shell escaping bypass legacy charsets – command injection](https://github.com/php/php-src/security/advisories/GHSA-8w5p-3fr7-83xp)
+* [Magnolia, a free post-quantum CA operated in Europe](https://blog.magnolia-ca.eu/hello/)
+* [Keycloak authentication bypass/account takeover vulnerability](https://nvd.nist.gov/vuln/detail/cve-2026-127227)
+* [mony.lol](https://mony.lol/)
 * [Principles of Loop Engineering](https://jonathannen.com/principles-of-loop-engineering/)
 * [The end of Anna's Archive](https://annas-archive.gl/)
 * [Linux privilege escalation on every kernel from v4.20](https://seclists.org/oss-sec/2026/q4/1214)
 * [Show HN: I'm 80 and built a wisdom playground with AI](https://wisdomtable.ai/)
-* [Saturday Morning Breakfast Cereal - Hook](https://www.smbc-comics.com/comic/hook-2)
-* [Saturday Morning Breakfast Cereal - AAA](https://www.smbc-comics.com/comic/aaa-2)
-* [Saturday Morning Breakfast Cereal - Solved](https://www.smbc-comics.com/comic/solved-2)
-* [TortillaGit: TortoiseGit for Everyone!](https://tortillagit.org)
-* [Technical Review at Oxide](https://rfd.shared.oxide.computer/rfd/0801)
-* [Saturday Morning Breakfast Cereal - Clearing](https://www.smbc-comics.com/comic/clearing)
 
 ### Things I'm star-ing
 
-
+* [harmony](https://github.com/y4my4my4m/harmony)
+  Federated social app: Discord-style servers and chat with ActivityPub. Vue 3 + Supabase + Tauri.
+* [whichllm](https://github.com/Andyyyy64/whichllm)
+  Find the local LLM that actually runs and performs best on your hardware. Ranked by real, recency-aware benchmarks, not parameter count. One command, run it instantly.
+* [TableTop-Beamer](https://github.com/McFredward/TableTop-Beamer)
+  Atmospheric projection mapping for tabletop board games.
+* [ARTEX](https://github.com/BaaRai/ARTEX)
+  ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.
+* [PcapAnalyzer](https://github.com/sebaandrada-cell/PcapAnalyzer)
+  Free, self-hosted pcap analyzer with 27 problem detectors and AI investigation
+* [OpenSLO](https://github.com/OpenSLO/OpenSLO)
+  Open specification for defining and expressing service level objectives (SLO)
+* [aws-emulator](https://github.com/aws/aws-emulator)
+  AWS Emulator is a local emulator of the AWS APIs.
+* [astroterm](https://github.com/da-luce/astroterm)
+  A planetarium for your terminal! Explore stars, planets, constellations, and more, all rendered right in the command line—no telescope required. ✨🪐
+* [proxhawk-tui](https://github.com/Mrdindon/proxhawk-tui)
+  A text console for Proxmox VE
+* [talorys](https://github.com/rociiu/talorys)
+  Your personal AI agent in your own Cloudflare account. Chat, memory, tasks, notes and scheduled reminders, deployed with one command: npx create-talorys@latest. Free-tier friendly, single-user, no telemetry.
 
 ### My Blog Posts
 
