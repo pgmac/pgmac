@@ -79,16 +79,16 @@ A table of things ...
 
 ### Articles I've added to my [Link Ace](https://links.pgmac.net.au/) list
 
+* [Principles of Loop Engineering](https://jonathannen.com/principles-of-loop-engineering/)
+* [The end of Anna's Archive](https://annas-archive.gl/)
+* [Linux privilege escalation on every kernel from v4.20](https://seclists.org/oss-sec/2026/q4/1214)
+* [Show HN: I'm 80 and built a wisdom playground with AI](https://wisdomtable.ai/)
 * [Saturday Morning Breakfast Cereal - Hook](https://www.smbc-comics.com/comic/hook-2)
 * [Saturday Morning Breakfast Cereal - AAA](https://www.smbc-comics.com/comic/aaa-2)
 * [Saturday Morning Breakfast Cereal - Solved](https://www.smbc-comics.com/comic/solved-2)
 * [TortillaGit: TortoiseGit for Everyone!](https://tortillagit.org)
 * [Technical Review at Oxide](https://rfd.shared.oxide.computer/rfd/0801)
 * [Saturday Morning Breakfast Cereal - Clearing](https://www.smbc-comics.com/comic/clearing)
-* [TableTop-Beamer: Atmospheric projection mapping for tabletop board games](https://github.com/McFredward/TableTop-Beamer)
-* [Saturday Morning Breakfast Cereal - Language](https://www.smbc-comics.com/comic/language-7)
-* [Saturday Morning Breakfast Cereal - Yay](https://www.smbc-comics.com/comic/yay)
-* [GitLab pushes a prompt injection to every instance](https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/)
 
 ### Things I'm star-ing
 
