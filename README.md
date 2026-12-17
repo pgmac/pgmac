@@ -92,26 +92,7 @@ A table of things ...
 
 ### Things I'm star-ing
 
-* [whichllm](https://github.com/Andyyyy64/whichllm)
-  Find the local LLM that actually runs and performs best on your hardware. Ranked by real, recency-aware benchmarks, not parameter count. One command, run it instantly.
-* [TableTop-Beamer](https://github.com/McFredward/TableTop-Beamer)
-  Atmospheric projection mapping for tabletop board games.
-* [ARTEX](https://github.com/BaaRai/ARTEX)
-  ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.
-* [PcapAnalyzer](https://github.com/sebaandrada-cell/PcapAnalyzer)
-  Free, self-hosted pcap analyzer with 27 problem detectors and AI investigation
-* [OpenSLO](https://github.com/OpenSLO/OpenSLO)
-  Open specification for defining and expressing service level objectives (SLO)
-* [aws-emulator](https://github.com/aws/aws-emulator)
-  AWS Emulator is a local emulator of the AWS APIs.
-* [astroterm](https://github.com/da-luce/astroterm)
-  A planetarium for your terminal! Explore stars, planets, constellations, and more, all rendered right in the command line—no telescope required. ✨🪐
-* [proxhawk-tui](https://github.com/Mrdindon/proxhawk-tui)
-  A text console for Proxmox VE
-* [talorys](https://github.com/rociiu/talorys)
-  Your personal AI agent in your own Cloudflare account. Chat, memory, tasks, notes and scheduled reminders, deployed with one command: npx create-talorys@latest. Free-tier friendly, single-user, no telemetry.
-* [c64-keyboard-font](https://github.com/szabadkai/c64-keyboard-font)
-  Photo-based reconstruction of classic Commodore 64 keycap lettering, with desktop fonts, webfont, editable outlines, and a specimen.
+
 
 ### My Blog Posts
 
