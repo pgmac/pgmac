@@ -79,6 +79,7 @@ A table of things ...
 
 ### Articles I've added to my [Link Ace](https://links.pgmac.net.au/) list
 
+* [Saturday Morning Breakfast Cereal - Ethics](https://www.smbc-comics.com/comic/ethics-10)
 * [Saturday Morning Breakfast Cereal - Blush](https://www.smbc-comics.com/comic/blush)
 * [Internet Friends](https://xkcd.com/3338/)
 * [CVE-2026-128988: PHP shell escaping bypass legacy charsets – command injection](https://github.com/php/php-src/security/advisories/GHSA-8w5p-3fr7-83xp)
@@ -88,7 +89,6 @@ A table of things ...
 * [Principles of Loop Engineering](https://jonathannen.com/principles-of-loop-engineering/)
 * [The end of Anna's Archive](https://annas-archive.gl/)
 * [Linux privilege escalation on every kernel from v4.20](https://seclists.org/oss-sec/2026/q4/1214)
-* [Show HN: I'm 80 and built a wisdom playground with AI](https://wisdomtable.ai/)
 
 ### Things I'm star-ing
 
