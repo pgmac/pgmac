@@ -79,6 +79,7 @@ A table of things ...
 
 ### Articles I've added to my [Link Ace](https://links.pgmac.net.au/) list
 
+* [Saturday Morning Breakfast Cereal - Below](https://www.smbc-comics.com/comic/below-2)
 * [Anna's Archive Torrent Swarm Triage](https://project-elyx.github.io/ATor/)
 * [Saturday Morning Breakfast Cereal - Ethics](https://www.smbc-comics.com/comic/ethics-10)
 * [Saturday Morning Breakfast Cereal - Blush](https://www.smbc-comics.com/comic/blush)
@@ -88,7 +89,6 @@ A table of things ...
 * [Keycloak authentication bypass/account takeover vulnerability](https://nvd.nist.gov/vuln/detail/cve-2026-127227)
 * [mony.lol](https://mony.lol/)
 * [Principles of Loop Engineering](https://jonathannen.com/principles-of-loop-engineering/)
-* [The end of Anna's Archive](https://annas-archive.gl/)
 
 ### Things I'm star-ing
 
