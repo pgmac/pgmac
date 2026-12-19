@@ -79,6 +79,7 @@ A table of things ...
 
 ### Articles I've added to my [Link Ace](https://links.pgmac.net.au/) list
 
+* [Anna's Archive Torrent Swarm Triage](https://project-elyx.github.io/ATor/)
 * [Saturday Morning Breakfast Cereal - Ethics](https://www.smbc-comics.com/comic/ethics-10)
 * [Saturday Morning Breakfast Cereal - Blush](https://www.smbc-comics.com/comic/blush)
 * [Internet Friends](https://xkcd.com/3338/)
@@ -88,7 +89,6 @@ A table of things ...
 * [mony.lol](https://mony.lol/)
 * [Principles of Loop Engineering](https://jonathannen.com/principles-of-loop-engineering/)
 * [The end of Anna's Archive](https://annas-archive.gl/)
-* [Linux privilege escalation on every kernel from v4.20](https://seclists.org/oss-sec/2026/q4/1214)
 
 ### Things I'm star-ing
 
