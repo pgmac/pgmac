@@ -79,6 +79,7 @@ A table of things ...
 
 ### Articles I've added to my [Link Ace](https://links.pgmac.net.au/) list
 
+* [Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s](https://compute.cheap/models/deepseek-v4-1-flash)
 * [Saturday Morning Breakfast Cereal - Below](https://www.smbc-comics.com/comic/below-2)
 * [Anna's Archive Torrent Swarm Triage](https://project-elyx.github.io/ATor/)
 * [Saturday Morning Breakfast Cereal - Ethics](https://www.smbc-comics.com/comic/ethics-10)
@@ -88,7 +89,6 @@ A table of things ...
 * [Magnolia, a free post-quantum CA operated in Europe](https://blog.magnolia-ca.eu/hello/)
 * [Keycloak authentication bypass/account takeover vulnerability](https://nvd.nist.gov/vuln/detail/cve-2026-127227)
 * [mony.lol](https://mony.lol/)
-* [Principles of Loop Engineering](https://jonathannen.com/principles-of-loop-engineering/)
 
 ### Things I'm star-ing
 
