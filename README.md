@@ -79,6 +79,7 @@ A table of things ...
 
 ### Articles I've added to my [Link Ace](https://links.pgmac.net.au/) list
 
+* [Researchers develop energy-efficient LLM that cuts energy use 96% and uses only 2.5 watts to produce 100 words per second — approach ditches matrix multiplication for simpler arithmetic without AI GPUs | Tom's Hardware](https://www.tomshardware.com/tech-industry/artificial-intelligence/researchers-develop-energy-efficient-llm-that-cuts-energy-use-96-percent-and-uses-only-2-5-watts-to-produce-100-words-per-second-approach-ditches-matrix-multiplication-for-simpler-arithmetic-without-ai-gpus)
 * [Saturday Morning Breakfast Cereal - Fact](https://www.smbc-comics.com/comic/fact)
 * [Claudnt: A chatbot that refuses every request](https://www.daniellitt.com/research-preview/)
 * [Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s](https://compute.cheap/models/deepseek-v4-1-flash)
@@ -88,7 +89,6 @@ A table of things ...
 * [Saturday Morning Breakfast Cereal - Blush](https://www.smbc-comics.com/comic/blush)
 * [Internet Friends](https://xkcd.com/3338/)
 * [CVE-2026-128988: PHP shell escaping bypass legacy charsets – command injection](https://github.com/php/php-src/security/advisories/GHSA-8w5p-3fr7-83xp)
-* [Magnolia, a free post-quantum CA operated in Europe](https://blog.magnolia-ca.eu/hello/)
 
 ### Things I'm star-ing
 
