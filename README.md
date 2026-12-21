@@ -79,6 +79,7 @@ A table of things ...
 
 ### Articles I've added to my [Link Ace](https://links.pgmac.net.au/) list
 
+* [Saturday Morning Breakfast Cereal - Math](https://www.smbc-comics.com/comic/math-6)
 * [Researchers develop energy-efficient LLM that cuts energy use 96% and uses only 2.5 watts to produce 100 words per second — approach ditches matrix multiplication for simpler arithmetic without AI GPUs | Tom's Hardware](https://www.tomshardware.com/tech-industry/artificial-intelligence/researchers-develop-energy-efficient-llm-that-cuts-energy-use-96-percent-and-uses-only-2-5-watts-to-produce-100-words-per-second-approach-ditches-matrix-multiplication-for-simpler-arithmetic-without-ai-gpus)
 * [Saturday Morning Breakfast Cereal - Fact](https://www.smbc-comics.com/comic/fact)
 * [Claudnt: A chatbot that refuses every request](https://www.daniellitt.com/research-preview/)
@@ -88,7 +89,6 @@ A table of things ...
 * [Saturday Morning Breakfast Cereal - Ethics](https://www.smbc-comics.com/comic/ethics-10)
 * [Saturday Morning Breakfast Cereal - Blush](https://www.smbc-comics.com/comic/blush)
 * [Internet Friends](https://xkcd.com/3338/)
-* [CVE-2026-128988: PHP shell escaping bypass legacy charsets – command injection](https://github.com/php/php-src/security/advisories/GHSA-8w5p-3fr7-83xp)
 
 ### Things I'm star-ing
 
