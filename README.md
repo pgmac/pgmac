@@ -79,6 +79,7 @@ A table of things ...
 
 ### Articles I've added to my [Link Ace](https://links.pgmac.net.au/) list
 
+* [Saturday Morning Breakfast Cereal - Mime](https://www.smbc-comics.com/comic/mime-3)
 * [Saturday Morning Breakfast Cereal - Rex](https://www.smbc-comics.com/comic/rex)
 * [Saturday Morning Breakfast Cereal - Math](https://www.smbc-comics.com/comic/math-6)
 * [Researchers develop energy-efficient LLM that cuts energy use 96% and uses only 2.5 watts to produce 100 words per second — approach ditches matrix multiplication for simpler arithmetic without AI GPUs | Tom's Hardware](https://www.tomshardware.com/tech-industry/artificial-intelligence/researchers-develop-energy-efficient-llm-that-cuts-energy-use-96-percent-and-uses-only-2-5-watts-to-produce-100-words-per-second-approach-ditches-matrix-multiplication-for-simpler-arithmetic-without-ai-gpus)
@@ -88,7 +89,6 @@ A table of things ...
 * [Saturday Morning Breakfast Cereal - Below](https://www.smbc-comics.com/comic/below-2)
 * [Anna's Archive Torrent Swarm Triage](https://project-elyx.github.io/ATor/)
 * [Saturday Morning Breakfast Cereal - Ethics](https://www.smbc-comics.com/comic/ethics-10)
-* [Saturday Morning Breakfast Cereal - Blush](https://www.smbc-comics.com/comic/blush)
 
 ### Things I'm star-ing
 
