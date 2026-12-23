@@ -101,7 +101,7 @@ A table of things ...
 * [ARTEX](https://github.com/BaaRai/ARTEX)
   ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.
 * [PcapAnalyzer](https://github.com/sebaandrada-cell/PcapAnalyzer)
-  Free, self-hosted pcap analyzer with 27 problem detectors and AI investigation
+  Self-hosted pcap analyzer: 58 checks for firewall blocks, retransmissions, DNS, TLS, VPN, VoIP and Wi-Fi problems, with the packets behind each finding
 * [OpenSLO](https://github.com/OpenSLO/OpenSLO)
   Open specification for defining and expressing service level objectives (SLO)
 * [aws-emulator](https://github.com/aws/aws-emulator)
