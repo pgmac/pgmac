@@ -79,6 +79,7 @@ A table of things ...
 
 ### Articles I've added to my [Link Ace](https://links.pgmac.net.au/) list
 
+* [Saturday Morning Breakfast Cereal - Pray](https://www.smbc-comics.com/comic/pray-4)
 * [Saturday Morning Breakfast Cereal - Fly](https://www.smbc-comics.com/comic/fly)
 * [Saturday Morning Breakfast Cereal - Mime](https://www.smbc-comics.com/comic/mime-3)
 * [Saturday Morning Breakfast Cereal - Rex](https://www.smbc-comics.com/comic/rex)
@@ -88,7 +89,6 @@ A table of things ...
 * [Claudnt: A chatbot that refuses every request](https://www.daniellitt.com/research-preview/)
 * [Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s](https://compute.cheap/models/deepseek-v4-1-flash)
 * [Saturday Morning Breakfast Cereal - Below](https://www.smbc-comics.com/comic/below-2)
-* [Anna's Archive Torrent Swarm Triage](https://project-elyx.github.io/ATor/)
 
 ### Things I'm star-ing
 
