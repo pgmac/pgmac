@@ -79,6 +79,7 @@ A table of things ...
 
 ### Articles I've added to my [Link Ace](https://links.pgmac.net.au/) list
 
+* [Saturday Morning Breakfast Cereal - Unhappy](https://www.smbc-comics.com/comic/unhappy)
 * [UK Pirate Radio – Archive of British pirate radio stations](https://ukpirateradio.co.uk/)
 * [Saturday Morning Breakfast Cereal - Pray](https://www.smbc-comics.com/comic/pray-4)
 * [Saturday Morning Breakfast Cereal - Fly](https://www.smbc-comics.com/comic/fly)
@@ -88,7 +89,6 @@ A table of things ...
 * [Researchers develop energy-efficient LLM that cuts energy use 96% and uses only 2.5 watts to produce 100 words per second — approach ditches matrix multiplication for simpler arithmetic without AI GPUs | Tom's Hardware](https://www.tomshardware.com/tech-industry/artificial-intelligence/researchers-develop-energy-efficient-llm-that-cuts-energy-use-96-percent-and-uses-only-2-5-watts-to-produce-100-words-per-second-approach-ditches-matrix-multiplication-for-simpler-arithmetic-without-ai-gpus)
 * [Saturday Morning Breakfast Cereal - Fact](https://www.smbc-comics.com/comic/fact)
 * [Claudnt: A chatbot that refuses every request](https://www.daniellitt.com/research-preview/)
-* [Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s](https://compute.cheap/models/deepseek-v4-1-flash)
 
 ### Things I'm star-ing
 
