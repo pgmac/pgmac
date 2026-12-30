@@ -79,7 +79,16 @@ A table of things ...
 
 ### Articles I've added to my [Link Ace](https://links.pgmac.net.au/) list
 
-
+* [Saturday Morning Breakfast Cereal - Words Words Words](https://www.smbc-comics.com/comic/words-words-words)
+* [Saturday Morning Breakfast Cereal - Lean In](https://www.smbc-comics.com/comic/lean-in)
+* [Saturday Morning Breakfast Cereal - Unhappy](https://www.smbc-comics.com/comic/unhappy)
+* [UK Pirate Radio – Archive of British pirate radio stations](https://ukpirateradio.co.uk/)
+* [Saturday Morning Breakfast Cereal - Pray](https://www.smbc-comics.com/comic/pray-4)
+* [Saturday Morning Breakfast Cereal - Fly](https://www.smbc-comics.com/comic/fly)
+* [Saturday Morning Breakfast Cereal - Mime](https://www.smbc-comics.com/comic/mime-3)
+* [Saturday Morning Breakfast Cereal - Rex](https://www.smbc-comics.com/comic/rex)
+* [Saturday Morning Breakfast Cereal - Math](https://www.smbc-comics.com/comic/math-6)
+* [Researchers develop energy-efficient LLM that cuts energy use 96% and uses only 2.5 watts to produce 100 words per second — approach ditches matrix multiplication for simpler arithmetic without AI GPUs | Tom's Hardware](https://www.tomshardware.com/tech-industry/artificial-intelligence/researchers-develop-energy-efficient-llm-that-cuts-energy-use-96-percent-and-uses-only-2-5-watts-to-produce-100-words-per-second-approach-ditches-matrix-multiplication-for-simpler-arithmetic-without-ai-gpus)
 
 ### Things I'm star-ing
 
@@ -92,7 +101,7 @@ A table of things ...
 * [ARTEX](https://github.com/BaaRai/ARTEX)
   ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.
 * [PcapAnalyzer](https://github.com/sebaandrada-cell/PcapAnalyzer)
-  Self-hosted pcap analyzer: 58 checks for firewall blocks, retransmissions, DNS, TLS, VPN, VoIP and Wi-Fi problems, with the packets behind each finding
+  Self-hosted pcap analyzer: 71 checks for firewall blocks, retransmissions, DNS, TLS, VPN, VoIP and Wi-Fi problems, with the packets behind each finding
 * [OpenSLO](https://github.com/OpenSLO/OpenSLO)
   Open specification for defining and expressing service level objectives (SLO)
 * [aws-emulator](https://github.com/aws/aws-emulator)
