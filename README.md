@@ -83,6 +83,8 @@ A table of things ...
 
 ### Things I'm star-ing
 
+* [shrooms.md](https://github.com/xraymemory/shrooms.md)
+  LOG IN, TURN ON, FREAK OUT
 * [harmony](https://github.com/y4my4my4m/harmony)
   Federated social app: Discord-style servers and chat with ActivityPub. Vue 3 + Supabase + Tauri.
 * [whichllm](https://github.com/Andyyyy64/whichllm)
@@ -101,8 +103,6 @@ A table of things ...
   A planetarium for your terminal! Explore stars, planets, constellations, and more, all rendered right in the command line—no telescope required. ✨🪐
 * [proxhawk-tui](https://github.com/Mrdindon/proxhawk-tui)
   A text console for Proxmox VE
-* [talorys](https://github.com/rociiu/talorys)
-  Your personal AI agent in your own Cloudflare account. Chat, memory, tasks, notes and scheduled reminders, deployed with one command: npx create-talorys@latest. Free-tier friendly, single-user, no telemetry.
 
 ### My Blog Posts
 
