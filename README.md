@@ -92,7 +92,7 @@ A table of things ...
 * [TableTop-Beamer](https://github.com/McFredward/TableTop-Beamer)
   Atmospheric projection mapping for tabletop board games.
 * [ARTEX](https://github.com/BaaRai/ARTEX)
-  ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.
+  Self-hosted autonomous penetration testing platform with replayable proof bundles, deterministic Go verifiers, and isolated sandboxes.
 * [PcapAnalyzer](https://github.com/sebaandrada-cell/PcapAnalyzer)
   Self-hosted pcap analyzer: 71 checks for firewall blocks, retransmissions, DNS, TLS, VPN, VoIP and Wi-Fi problems, with the packets behind each finding
 * [OpenSLO](https://github.com/OpenSLO/OpenSLO)
